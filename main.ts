@@ -63,8 +63,8 @@ function totalGrams(): number {
 
 function buildRecipe(): string {
   const lines: string[] = [
-    "Kitchen Libre-inspired perfume (original, one 30g bottle)",
-    "Use a 0.1g kitchen scale; weigh everything into a clean glass.",
+    "Kitchen Libre-inspired perfume (original, 30g bottle)",
+    "Use a 0.1g kitchen scale; weigh skin-safe oils into a clean glass.",
     ...layers.map(layerLine),
     `Add perfumer's alcohol ${formatGrams(alcoholGrams)} (total ${formatGrams(totalGrams())}). ` +
       "Stir 1 minute, funnel into a 30ml spray bottle, cap tightly.",
